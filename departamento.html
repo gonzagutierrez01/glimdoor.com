@@ -2,13 +2,13 @@
 <html lang="es">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Un recorrido de ejemplo · Glimdoor</title>
-<meta name="description" content="Un departamento de demostración para caminar desde el celular. Así se recibe un recorrido 3D de Glimdoor.">
-<meta property="og:title" content="Un recorrido de ejemplo · Glimdoor"><meta property="og:description" content="Un departamento de demostración para caminar desde el celular."><meta property="og:type" content="website"><meta property="og:url" content="https://glimdoor.com/departamento"><meta property="og:image" content="https://glimdoor.com/departamento/portada.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<title>Un departamento para recorrer · Glimdoor</title>
+<meta name="description" content="Un departamento de demostración para caminar desde el celular, de día y de noche. Así se recibe un recorrido 3D de Glimdoor.">
+<meta property="og:title" content="Un departamento para recorrer · Glimdoor"><meta property="og:description" content="Se camina desde el celular, de día y de noche."><meta property="og:type" content="website"><meta property="og:url" content="https://glimdoor.com/departamento"><meta property="og:image" content="https://glimdoor.com/departamento/portada.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#17120d"><link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="./assets/departamento-CvSIiSZs.js"></script>
+  <script type="module" crossorigin src="./assets/departamento-Bi1N7cTh.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/Pass-DY5ip4zb.js">
-  <link rel="stylesheet" crossorigin href="./assets/departamento-CizthjfE.css">
+  <link rel="stylesheet" crossorigin href="./assets/departamento-DjuBXUs_.css">
 </head>
 <body class="cargando">
 <canvas id="lienzo" tabindex="0" aria-label="Recorrido 3D del departamento. Flechas para caminar."></canvas>
@@ -17,14 +17,15 @@
   <nav aria-label="Principal"><a class="lk" href="./#contacto">Pedir un recorrido</a></nav>
 </header>
 <main id="intro">
-  <h1><span>Así se recibe</span> <span>un recorrido.</span></h1>
-  <div class="abajo"><p>Un link como este para cada propiedad.<br>Se abre en el celular, sin instalar nada.</p><button id="entrar" class="bt lleno">Entrar</button></div>
+  <h1><span>Ahora,</span> <span>un departamento.</span></h1>
+  <div class="abajo"><p>Así se recibe un recorrido:<br>un link por propiedad, de día y de noche.</p><button id="entrar" class="bt lleno">Entrar</button></div>
   <p class="legal">Departamento de demostración, proyectado por Glimdoor. Cada recorrido es una recreación 3D ilustrativa a partir de fotos y plano. Medidas, terminaciones e iluminación aproximadas. No reemplaza la visita.</p>
 </main>
 <div id="mapa" aria-label="Plano. Elegir un ambiente para ir."></div>
 <aside id="paseo" inert aria-label="Recorrido">
   <p id="tip"></p>
   <div id="donde"><p id="amb" aria-live="polite"></p><p id="med"></p></div>
+  <div class="luzl"><label for="dial">Mover la luz</label><input id="dial" type="range" min="0" max="1000" value="600"><output id="hh" for="dial">17:25</output></div>
   <nav id="lista" aria-label="Ambientes"></nav>
   <p class="nota">Recreación 3D ilustrativa. Medidas aproximadas.</p>
 </aside>
