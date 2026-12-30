@@ -5,9 +5,9 @@
 <title>Glimdoor · Recorridos 3D para propiedades</title>
 <meta name="description" content="Glimdoor convierte las fotos y el plano de una propiedad en una recreación 3D que se recorre de día y de noche, antes de la visita.">
 <meta name="theme-color" content="#17120d"><link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="./assets/index-CibpZ2I5.js"></script>
+  <script type="module" crossorigin src="./assets/index-CaUCURrp.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/parpado-QgfuUHnL.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-L1OfJdrs.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-BCrtgzzo.css">
 </head>
 <body class="cargando">
 <canvas id="lienzo" aria-hidden="true"></canvas>
@@ -60,10 +60,16 @@
   </section>
 
   <section id="contacto" data-de="13" data-a="99">
-    <h2 class="gr"><span style="--x:6;--y:14;--mx:7;--my:12">Una propiedad,</span> <span style="--x:46;--y:27;--mx:44;--my:18.5">un link.</span></h2>
-    <form id="form">
-      <p class="frase">Hola, soy <input id="f1" name="nombre" autocomplete="name" placeholder="tu nombre" aria-label="Tu nombre" size="9"> de <input id="f2" name="inmobiliaria" autocomplete="organization" placeholder="tu inmobiliaria" aria-label="Tu inmobiliaria" size="13">. Quiero ver <select id="f3" aria-label="Tipo de propiedad"><option>una casa</option><option>un departamento</option><option>un loft</option><option>un emprendimiento</option></select> en 3D.</p>
-      <button class="bt lleno" type="submit" id="enviar">Enviar por WhatsApp</button><a class="lk" href="./departamento">Recorrer el departamento</a><span id="aviso" role="status"></span>
+    <h2 class="gr"><span>Abramos</span> <span>la primera puerta.</span></h2>
+    <form id="form" novalidate>
+      <div class="campos">
+        <input name="nombre" autocomplete="name" placeholder="Tu nombre" aria-label="Tu nombre" maxlength="80">
+        <input name="contacto" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="Tu mail o WhatsApp" aria-label="Tu mail o WhatsApp" maxlength="120">
+        <textarea name="mensaje" rows="3" placeholder="Cuéntanos qué propiedad quieres mostrar." aria-label="Mensaje" maxlength="2000"></textarea>
+        <input type="checkbox" name="botcheck" class="trampa" tabindex="-1" autocomplete="off" aria-hidden="true">
+      </div>
+      <button class="bt lleno" type="submit" id="enviar">Enviar</button><span id="aviso" role="status"></span>
+      <p id="recibido" tabindex="-1" hidden>Recibido.<br>Te respondemos pronto.</p>
     </form>
     <p class="pie">Estamos sumando las primeras inmobiliarias.<br><a href="mailto:open@glimdoor.com">open@glimdoor.com</a> · Buenos Aires, Argentina.</p>
     <p class="pie der legal">Casa de demostración, proyectada para esta web. Cada recorrido es una recreación 3D ilustrativa a partir de fotos y plano. Medidas, terminaciones e iluminación aproximadas. No reemplaza la visita.</p>
