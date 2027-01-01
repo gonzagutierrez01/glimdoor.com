@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Glimdoor · Recorridos 3D para propiedades</title>
-<meta name="description" content="Glimdoor convierte las fotos y el plano de una propiedad en una recreación 3D que se recorre de día y de noche, antes de la visita.">
+<meta name="description" content="Recorridos 3D para desarrolladoras e inmobiliarias, de propiedades terminadas o en construcción. Se abren con un link, de día y de noche.">
 <meta name="theme-color" content="#17120d"><link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="./assets/index-D6AhdTtq.js"></script>
+  <script type="module" crossorigin src="./assets/index-Cieb9HSj.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/parpado-orW6jedH.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-DPLgqRFY.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-B_A7vb06.css">
 </head>
 <body class="cargando">
 <canvas id="lienzo" aria-hidden="true"></canvas>
@@ -20,16 +20,16 @@
 <main>
   <section id="inicio" data-de="-1" data-a=".85">
     <h1 class="gr"><span style="--x:8;--y:18;--mx:7;--my:15">La puerta</span> <span style="--x:54;--y:31;--mx:34;--my:24.5">ya está</span> <span style="--x:24;--y:66;--mx:7;--my:66">abierta.</span></h1>
-    <p class="pie">Recorridos 3D para propiedades<br>que merecen más que fotos.</p>
-    <p class="pie der baja">Deslizar para entrar</p>
+    <p class="pie">Recorridos 3D de propiedades<br>terminadas o en construcción.</p>
+    <button type="button" class="baja" id="baja"><span>Deslizar <span class="raton">hacia abajo </span>para entrar</span><i aria-hidden="true"></i></button>
   </section>
 
   <section id="puerta" data-de="1.45" data-a="2.05"><h2 class="gr"><span style="--x:10;--y:44;--mx:9;--my:40">Adelante.</span></h2></section>
 
   <section id="plano" data-de="2.45" data-a="3.6">
-    <h2 class="gr ch"><span style="--x:5;--y:15;--mx:7;--my:13">De un plano<br>y unas fotos,</span> <span style="--x:69;--y:72;--mx:22;--my:74">una casa que<br>se recorre.</span></h2>
+    <h2 class="gr ch"><span style="--x:5;--y:15;--mx:7;--my:13">Nadie se<br>enamora de<br>un plano.</span> <span style="--x:72;--y:72;--mx:22;--my:74">De una visita,<br>sí.</span></h2>
     <div id="dibujo"></div>
-    <p class="pie">Trabajamos con el material<br>que la inmobiliaria ya tiene.</p>
+    <p class="pie">Trabajamos con el material<br>que ya tiene la obra o el anuncio.</p>
   </section>
 
   <section id="hora" data-de="4.35" data-a="5.5">
@@ -45,7 +45,7 @@
 
   <section id="servicio" data-de="8.45" data-a="9.6">
     <h2 class="gr"><span style="--x:6;--y:15;--mx:7;--my:12">Que lleguen</span> <span class="mini" style="--x:19;--y:31.5;--mx:8;--my:20.6">a la visita</span> <span style="--x:31;--y:29;--mx:31;--my:18.6">con una idea <br class="mo">más clara.</span></h2>
-    <ol class="pasos"><li><b>Llegan las fotos y el plano.</b> Los mismos del anuncio.</li><li><b>Levantamos la propiedad en 3D.</b> La inmobiliaria la aprueba antes de publicar.</li><li><b>Se comparte un link.</b> Se abre en el celular, sin instalar nada.</li></ol>
+    <ol class="pasos"><li><b>Llegan los planos.</b> Con las terminaciones de la obra o las fotos del anuncio.</li><li><b>Levantamos la propiedad en 3D.</b> Nada se publica sin la aprobación del cliente.</li><li><b>Se comparte un link.</b> Se abre en el celular, sin instalar nada.</li></ol>
   </section>
 
   <section id="libre" data-de="10.4" data-a="11.35">
@@ -65,14 +65,14 @@
       <div class="campos">
         <input name="nombre" autocomplete="name" placeholder="Tu nombre" aria-label="Tu nombre" maxlength="80">
         <input name="contacto" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="Tu mail o WhatsApp" aria-label="Tu mail o WhatsApp" maxlength="120">
-        <textarea name="mensaje" rows="3" placeholder="Cuéntanos qué propiedad quieres mostrar." aria-label="Mensaje" maxlength="2000"></textarea>
+        <textarea name="mensaje" rows="3" placeholder="Cuéntanos qué propiedad o proyecto quieres mostrar." aria-label="Mensaje" maxlength="2000"></textarea>
         <input type="checkbox" name="botcheck" class="trampa" tabindex="-1" autocomplete="off" aria-hidden="true">
       </div>
       <button class="bt lleno" type="submit" id="enviar">Enviar</button><span id="aviso" role="status"></span>
       <p id="recibido" tabindex="-1" hidden>Recibido.<br>Te respondemos pronto.</p>
     </form>
-    <p class="pie">Estamos sumando las primeras inmobiliarias.<br><a href="mailto:open@glimdoor.com">open@glimdoor.com</a> · Buenos Aires, Argentina.</p>
-    <p class="pie der legal">Casa de demostración, proyectada para esta web. Cada recorrido es una recreación 3D ilustrativa a partir de fotos y plano. Medidas, terminaciones e iluminación aproximadas. No reemplaza la visita.</p>
+    <p class="pie">Para desarrolladoras e inmobiliarias.<br><a href="mailto:open@glimdoor.com">open@glimdoor.com</a> · Buenos Aires, Argentina.</p>
+    <p class="pie der legal">Casa de demostración, proyectada para esta web. Cada recorrido es una recreación 3D ilustrativa a partir de planos, terminaciones o fotos. Medidas, materiales e iluminación aproximados. No reemplaza la visita.</p>
   </section>
 </main>
 
